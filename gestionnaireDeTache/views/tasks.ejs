@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Liste des tâches</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="container">
+  <h1>Tâches</h1>
+  <p>nb taches: <%= tasks.length %></p>
+  <ul class="task-list">
+    <% tasks.forEach(task => { %>
+      <li class="<%= task.done ? 'done' : '' %>">
+        <span class="task-title"><%= task.title %></span>
+      </li>
+    <% }) %>
+  </ul>
+  <a href="/">Retour à l'accueil</a>
+</div>
+</body>
+</html>
